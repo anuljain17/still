@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Set up GaugeRelay, understand reading states, recover camera or paired-Watch connection issues, and contact Anul Jain for help.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#07161e">
+  <title>Support — GaugeRelay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell"><a class="brand" href="index.html" aria-label="GaugeRelay home"><span class="brand-mark" aria-hidden="true"></span>GaugeRelay</a><nav class="site-nav" aria-label="Main navigation"><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav></header>
+  <div class="shell"><div class="preview-banner"><strong>COMING SOON · 0.1.0 (4)</strong><span>Not yet available on the App Store. Support is available by email.</span></div></div>
+  <main id="main" class="shell">
+    <div class="page-heading"><p class="eyebrow">Support</p><h1>Start with<br>one clear number.</h1><p class="lede">A short guide to your first reading, what each state means, and how to try again when the camera or connection needs attention.</p><nav class="toc" aria-label="On this page"><a href="#first-reading">First reading</a><a href="#recovery">Troubleshooting</a><a href="#snapshots">Snapshots</a><a href="#feedback">Accessibility &amp; help</a></nav></div>
+    <div class="document">
+      <section id="first-reading" aria-labelledby="first-title"><h2 id="first-title">Your first reading</h2><ol>
+        <li>Open GaugeRelay on your iPhone and paired Apple Watch. Keep both apps open and connected. The app requires iOS 17+ and watchOS 10+.</li>
+        <li>On iPhone, enter a target and a nonnegative tolerance using ungrouped numbers such as <strong>1000</strong>. Decimal entries such as <strong>1.5</strong> or <strong>1,5</strong> are accepted; ambiguous entries such as <strong>1,000</strong> or <strong>1.000</strong> are rejected. Enter the optional short unit label separately. The unit is a label; no conversion occurs.</li>
+        <li>Tap <strong>Start camera</strong> and allow camera access when iOS asks.</li>
+        <li>Place one clear digital number inside the frame. Reduce glare and movement. Wait for <strong>three consistent, fresh readings</strong>, then compare the result with the actual display.</li>
+        <li>On Watch, check below, at or above target. <strong>Freeze</strong> holds a labeled snapshot. <strong>Resume</strong> returns to the latest available reading.</li>
+      </ol><aside class="note"><p><strong>Use ordinary tabletop scales and noncritical hobby displays.</strong> GaugeRelay is an OCR aid, not a measuring instrument. Segmented digits, glare and missing decimal points can produce incorrect results. Do not use it for medical decisions, electrical safety or critical pressure limits.</p></aside></section>
+      <section id="recovery" aria-labelledby="recovery-title"><h2 id="recovery-title">When a reading is missing</h2><p>Tap a state below for the next step.</p>
+        <details class="recovery"><summary>Camera access is off</summary><p>Enable GaugeRelay's camera access in iPhone Settings, return to the app and tap Start. Permission is requested when you start capture, not merely when you open the app.</p></details>
+        <details class="recovery"><summary>No camera is available</summary><p>GaugeRelay needs an available iPhone camera to read a display. Close and reopen the app, then try Start camera again. If the camera remains unavailable, contact support with your iPhone model and iOS version.</p></details>
+        <details class="recovery"><summary>Waiting for a number</summary><p>Keep a single clear number in the frame. Reduce glare and movement. Multiple numbers, weak text or ambiguous separators are rejected. Analog gauges are not supported, and units are not inferred.</p></details>
+        <details class="recovery"><summary>Reading expired</summary><p>A reading older than three seconds is no longer live. Check the camera framing and keep both apps active. Wait for fresh readings; an old value is not a current confirmation.</p></details>
+        <details class="recovery"><summary>Reconnect iPhone</summary><p>Open both apps and check the paired connection, then use Reconnect. A resent reading keeps its original timestamp, so it may still be expired until a fresh reading arrives.</p></details>
+        <details class="recovery"><summary>Camera interrupted</summary><p>Stop capture, resolve the interruption and explicitly start again. Moving the iPhone app into the background stops its camera. There is no continuous background monitoring.</p></details>
+        <details class="recovery"><summary>Frozen snapshot</summary><p>This value does not update. Resume when you need the latest available reading. The snapshot keeps its original target, unit and observation time; it is not a live confirmation.</p></details>
+      </section>
+      <section id="snapshots" aria-labelledby="snapshot-title"><h2 id="snapshot-title">Understand Freeze and Resume</h2><p>Freeze is <strong>local to each device</strong>. Freezing the Watch does not freeze the iPhone display. A frozen snapshot remains in that app's memory until you resume or its process ends; it is not saved to a reading history.</p><p>Targets and live readings are session-only. Stopping capture creates or deletes no image files because the app does not maintain an image library. There is no saved history to restore after termination.</p></section>
+      <section id="feedback" aria-labelledby="feedback-title"><h2 id="feedback-title">Accessibility and help</h2><p>The interface uses native controls, scalable text, and labels alongside colors and symbols. Watch Freeze includes an accessibility Quick Action. VoiceOver, Quick Actions and hardware haptics have not yet been verified on physical devices.</p><p>GaugeRelay is provided by Anul Jain, based in India. For help, email <a href="mailto:support@wristaudiooffline.app?subject=GaugeRelay%20support">support@wristaudiooffline.app</a>.</p><p>Include your device model, OS and app version, the steps you tried, the expected result, and whether camera or connection state changed. Do not send credentials, private camera images or sensitive measurements. Use a harmless sample display to demonstrate an issue.</p><p>Read the <a href="privacy.html">privacy policy</a> for processing, transfer, retention and support-message details.</p></section>
+    </div>
+  </main>
+  <footer class="site-footer shell"><p>© 2026 Anul Jain · GaugeRelay 0.1.0 (4)</p><nav class="footer-links" aria-label="Footer"><a href="index.html">Overview</a><a href="privacy.html">Privacy</a></nav></footer>
+</body>
+</html>
